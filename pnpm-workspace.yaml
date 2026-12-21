@@ -7,17 +7,26 @@ onlyBuiltDependencies:
   - esbuild
 
 overrides:
-  tar: ^7.5.21
-  brace-expansion: ^5.0.9
+  brace-expansion: 5.1.6
   postcss: ^8.5.26
-  serialize-javascript: ^7.0.5
+  serialize-javascript: 7.1.5
   nanoid@3: 3.3.18
-  js-yaml: ~4.3.2
+  js-yaml@4: 4.3.3
   form-data: ^4.0.6
   tmp: ^0.2.6
-  qs: ^6.15.2
+  qs: 6.17.2
   '@babel/core@7': ~7.29.6
-  body-parser: ^2.3.0
+  body-parser: 2.4.0
   uuid@8: 11.1.1
   browserslist: ^4.28.7
   baseline-browser-mapping: ^2.11.0
+  unzipper: 0.12.5
+  follow-redirects: 1.16.3
+  cross-spawn@7: 7.1.2
+  source-map-js: 1.3.0
+  proxy-addr: 2.0.8
+  glob@7: 14.0.9
+  glob@13: 14.0.9
+  minimatch@10: 11.0.20
+  semver@6: 6.3.2
+  semver@7: 7.8.6
